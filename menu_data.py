@@ -1,0 +1,20 @@
+MENU_PRICES = {
+    "Thali": 350,
+    "Salad": 159,
+    "Biryani": 199,
+    "LittiChokha": 79,
+    "ChickenCurry": 259,
+    "PaneerTikka": 199,
+    "ChickenTikka": 299,
+    "FishTikka": 299,
+    "ChocoBrownie": 89,
+    "GulabJamun": 59,
+    "Paan": 50,
+    "Rasmalai": 30,
+    "Jalebi": 75,
+    "Tea": 30,
+    "Cola": 45,
+    "Coffee": 40,
+    "Orange": 70,
+    "Water": 20
+}
